@@ -1,0 +1,27 @@
+name: Board programming
+accent: green
+icon: chip
+fields:
+  - name: MCU
+    description: Microcontroller or SoC on the board
+    type: text
+  - name: Clock
+    description: Maximum CPU frequency
+    type: text
+  - name: Flash
+    description: Program memory size
+    type: text
+  - name: Voltage
+    description: Operating logic level
+    type: choice
+    options: [3.3 V, 5 V]
+  - name: Connectivity
+    description: Wi-Fi, Bluetooth or none
+    type: text
+chapters:
+  - name: Setup
+    description: Install the tools and prepare the board
+  - name: First program
+    description: Upload a first sketch and see it run
+  - name: Flashing and serial monitor
+    description: Upload code and read the board's output

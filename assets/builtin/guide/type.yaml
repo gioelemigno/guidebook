@@ -1,0 +1,13 @@
+name: Software
+accent: blue
+icon: phone
+fields:
+  - name: Version
+    description: Version of the software
+    type: text
+  - name: Platform
+    description: Android, iOS, web or desktop
+    type: text
+chapters:
+  - name: Getting started
+    description: Install and open the app for the first time

@@ -1,0 +1,22 @@
+name: Mechanical watches
+accent: brass
+icon: watch
+fields:
+  - name: Jewels
+    description: Number of jewels
+    type: number
+  - name: Beat rate
+    description: Vibrations per hour
+    type: text
+  - name: Power reserve
+    description: Hours when fully wound
+    type: text
+  - name: Winding
+    description: How the watch is wound
+    type: choice
+    options: [Automatic, Manual]
+chapters:
+  - name: Disassembly
+    description: Take the movement apart
+  - name: Assembly
+    description: Put it together and lubricate
